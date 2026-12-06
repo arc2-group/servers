@@ -30,7 +30,6 @@
 
   boot = {
     consoleLogLevel = lib.mkDefault 0;
-    initrd.verbose = false;
     kernelModules = [ "vhost_vsock" ];
     kernelParams = [
       "udev.log_priority=3"
