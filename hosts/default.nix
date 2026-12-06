@@ -64,7 +64,10 @@
     in
     {
       settings = {
-        experimental-features = "flakes nix-command";
+        experimental-features = [
+          "flakes"
+          "nix-command"
+        ];
         trusted-users = [
           "root"
           "${username}"
