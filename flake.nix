@@ -1,7 +1,7 @@
 {
   inputs = {
-    nixpkgs_latest.url = "github:NixOS/nixpkgs/nixos-26.11";
-    nixpkgs_unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs_latest.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
+    nixpkgs_unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
 
     agenix.url = "github:ryantm/agenix";
     agenix.inputs.nixpkgs.follows = "nixpkgs_latest";

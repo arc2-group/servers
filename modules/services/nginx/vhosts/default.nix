@@ -8,7 +8,6 @@
     ./media.nix
     ./pve.nix
     ./qrp.nix
-    ./sharkey.nix
     ./uptimekuma.nix
     ./vaultwarden.nix
     ./owntracks.nix
