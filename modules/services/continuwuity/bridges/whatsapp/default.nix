@@ -48,8 +48,6 @@ _: {
         };
       };
     };
-
-    serviceDependencies = [ "continuwuity.service" ];
   };
 
   nixpkgs.config.permittedInsecurePackages = [
